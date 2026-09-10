@@ -21,12 +21,13 @@ Analyzed raw e-commerce transaction logs to build a conversion funnel and cohort
 ## Dataset
 Raw e-commerce transaction logs — includes user activity events (page views, add-to-cart, purchases), timestamps, and customer identifiers.
 
-## Project Structure
+## How to Access the Analysis
+The complete work — funnel calculations, cohort tables, executive summary, and documented assumptions — lives in the linked Google Sheet above and can be viewed without downloading anything. To explore the formulas yourself, open the link and use **File → Make a copy**.
+
 ```
 ecommerce-conversion-cohort-analysis/
 │
-├── README.md                  ← You are here
-└── ecommerce_analysis.xlsx    ← Google Sheets export (if downloaded)
+└── README.md    ← You are here (full analysis hosted in Google Sheets, linked above)
 ```
 
 ## Skills Demonstrated
@@ -43,8 +44,8 @@ ecommerce-conversion-cohort-analysis/
 - Include statistical significance testing on conversion rate differences
 
 ## Author
-**Cynthia Villanueva**
-[Tableau Public Profile](https://public.tableau.com/app/profile/cynthia.villanueva5504)
+**Cynthia Villanueva** — Business Intelligence Analyst
+[Tableau Public Profile](https://public.tableau.com/app/profile/cynthia.villanueva5504) · [LinkedIn](https://www.linkedin.com/in/cynthia-lilly-villanueva)
 
 ---
-*Project completed as part of the TripleTen BI Analytics Bootcamp — Sprint 3*
+*Project completed as part of the TripleTen Business Intelligence Analytics Program — Sprint 3*
